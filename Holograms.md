@@ -26,7 +26,7 @@ running, usually with a loop and `sleep()`, if its holograms should stay
 visible or continue updating.
 
 For the complete Lua API, limits, error messages and examples, see the
-[Advanced Hologram Lua Guide](../ADVANCED_HOLOGRAM_LUA.md).
+[Advanced Hologram Lua Guide](https://github.com/Wutzuket/Overdrive/blob/main/ADVANCED_HOLOGRAM_LUA.md).
 
 ## Example
 
